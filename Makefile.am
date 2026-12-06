@@ -23,7 +23,7 @@ EXTRA_DIST = \
 doc_DATA = ChangeLog COPYING COPYING.LIB LICENSE \
 	README.md README.betatester README.developer
 
-SUBDIRS = macros include lib security \
+SUBDIRS = macros include lib \
 	$(BACKEND_LIST) \
 	$(RIG_BACKEND_LIST) \
 	$(ROT_BACKEND_LIST) \
