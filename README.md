@@ -1,3 +1,5 @@
+> **This is Hamlib as used by AllMySat for Desktop**, with its changes: see [ALLMYSAT.md](ALLMYSAT.md). Hamlib's own README follows.
+
 Hamlib
 ======
 
